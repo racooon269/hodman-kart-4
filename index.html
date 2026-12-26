@@ -46,16 +46,26 @@ svg{display:block;width:1em;height:1em;fill:currentColor}
 .red{border:.62cqw solid #ffb078;box-shadow:inset 0 1cqw .71cqw #ffb89666,inset 0 -1cqw 1cqw #69030d77,0 .9cqw 0 #70121a,0 1.3cqw 2cqw #21080c96;background:linear-gradient(175deg,#ff4f2d,#ea2515 45%,#cd110d 48%,#ca0b0b 69%,#f0270e);color:#fff7e8;text-shadow:0 .53cqw .46cqw #811717}
 .action{display:flex;align-items:center;justify-content:center;gap:2.4cqw;border-radius:4cqw;font-size:6.05cqw;width:100%;height:15.2cqw;transform:skewX(-6deg);margin-bottom:1.5cqw}
 .action svg{font-size:7.3cqw;filter:drop-shadow(0 .42cqw .45cqw #701212)}
-.action:active,.arrow.down,.arrow:active{translate:0 .89cqw;filter:brightness(.85)}
-#pad{position:absolute;bottom:var(--safe);left:0;width:100%;display:flex;align-items:center;justify-content:space-evenly;filter:drop-shadow(0 .55cqw .41cqw #28091555);z-index:3}
-.arrow{width:29.5cqw;height:17cqw;transform:skew(-12deg);border-radius:4.8cqw;border-color:#ffc49e}
-#right{transform:skew(12deg)}
-.arrow svg{font-size:12cqw;width:1.32em;filter:drop-shadow(0 .43cqw .34cqw #810608);transform:skewX(12deg)}
-#right svg{transform:scaleX(-1) skewX(12deg)}
-#fire{position:relative;height:22.3cqw;width:22.3cqw;border-radius:50%;background:conic-gradient(#ffeb60 var(--arc,100%),#503432 0);box-shadow:0 0 0 .44cqw #eb6d09,0 0 3.2cqw #ffad09;isolation:isolate}
+.action:active{translate:0 .89cqw;filter:brightness(.85)}
+#launchRow{display:grid;grid-template-columns:1fr 1fr;gap:2.4cqw}
+#start{font-size:4.98cqw;gap:1.28cqw}
+#start svg{font-size:6.25cqw}
+#how{font-size:3.88cqw;gap:1.35cqw;background:linear-gradient(170deg,#235168,#0c283b 52%,#102334);border:.45cqw solid #77e7e0;color:#affff7;box-shadow:inset 0 .62cqw .8cqw #8ceaf935,0 .86cqw 0 #09202c}
+#how svg{font-size:5.7cqw;filter:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round}
+#pad{position:absolute;bottom:var(--safe);left:2.4%;width:95.2%;display:grid;grid-template-columns:repeat(5,1fr);gap:1.8cqw;align-items:center;filter:drop-shadow(0 .55cqw .41cqw #28091555);z-index:3}
+#pad button{width:100%;height:19.2cqw;position:relative}
+#pad .down{translate:0 .83cqw;filter:brightness(1.33);box-shadow:inset 0 .99cqw 2cqw #04142180,0 0 2cqw #fff6}
+.arrow,.pedal{border-radius:3.8cqw;border:.44cqw solid #fdf2d5a6;box-shadow:inset 0 .69cqw .9cqw #ffffff4d,inset 0 -1cqw 1cqw #0d081730,0 .84cqw 0 #021321;background:linear-gradient(167deg,#405c73,#173349 48%,#112b41 50%,#1a415c)}
+.arrow svg{font-size:9.55cqw;width:1.32em;filter:drop-shadow(0 .6cqw .34cqw #021720)}
+#right svg{transform:scaleX(-1)}
+.pedal{align-content:center;gap:1.4cqw;font-size:3.28cqw}
+.pedal svg{width:9cqw;height:7.3cqw}
+#gas{background:linear-gradient(168deg,#63ffe4,#2cdebd 48%,#13caac 50%,#28edd5);color:#082e38;border-color:#baffee;font-size:4.05cqw}
+#brake{border-color:#ffbf96;background:linear-gradient(168deg,#ff633c,#f23b20 48%,#de2214 50%,#bd1514);box-shadow:inset 0 .69cqw .9cqw #fff6,inset 0 -1cqw 1cqw #79101155,0 .84cqw 0 #70121a}
+#pad #fire{height:17.5cqw;width:17.5cqw;border-radius:50%;background:conic-gradient(#ffeb60 var(--arc,100%),#503432 0);box-shadow:0 0 0 .44cqw #eb6d09,0 0 3.2cqw #ffad09;isolation:isolate}
 #fire:before{content:"";position:absolute;inset:1.08cqw;border-radius:50%;background:radial-gradient(circle at 50% 72%,#fe7011,#b70700 70%);box-shadow:inset 0 .34cqw 1.3cqw #fff9bc,inset 0 -.55cqw 1.15cqw #7b1913;z-index:-1}
-#fire:after{content:'';position:absolute;inset:1.5cqw -2.72cqw;border-radius:50%;border-style:solid;border-color:transparent #ffd13b;border-width:2cqw .81cqw;filter:drop-shadow(0 0 .7cqw #ff9400)}
-#fire svg{font-size:14.5cqw;filter:drop-shadow(0 0 .7cqw #ff9a05)}
+#fire:after{content:'';position:absolute;inset:1.3cqw -1.14cqw;border-radius:50%;border-style:solid;border-color:transparent #ffd13b;border-width:2cqw .55cqw;filter:drop-shadow(0 0 .7cqw #ff9400)}
+#fire svg{font-size:11.45cqw;filter:drop-shadow(0 0 .7cqw #ff9a05)}
 #fire.cool:before{background:#38252b}#fire.cool svg{opacity:.19}#fire.cool:after{display:none}
 #fire.cool{box-shadow:0 0 0 .38cqw #ffcf82aa,0 1cqw 1.25cqw #28051488}
 #fire span{position:absolute;font-size:8cqw}
@@ -64,7 +74,7 @@ svg{display:block;width:1em;height:1em;fill:currentColor}
 #signal{top:29%;font-size:29cqw;line-height:1;z-index:2;filter:drop-shadow(0 .65cqw 0 #813205) drop-shadow(0 .88cqw .7cqw #2b0609aa);color:#ffd832;-webkit-text-stroke:.66cqw #fff6cf;paint-order:stroke fill}
 #banner{bottom:14%;font-size:6cqw;padding:2.6cqw 0 3cqw;letter-spacing:.015em;background:linear-gradient(100deg,#811114cf,#e82c13 45%,#9f0e0cdf);border-block:.48cqw solid #fcb533;text-shadow:0 2px #7f1515}
 #toast{top:17%;font-size:6.5cqw;text-shadow:0 .45cqw .5cqw #4e0d0e,0 0 2cqw #000;color:#ffe264}
-#overlay{position:absolute;inset:0;background:#160e1880;display:grid;place-items:center;z-index:4}
+#overlay{position:absolute;inset:0;background:#04101ed1;display:grid;place-items:center;z-index:7}
 #card{width:85%;padding:6cqw;border-radius:5cqw;background:linear-gradient(156deg,#3b2724ee,#17151bf7);border:.45cqw solid #ffe4ba77;text-align:center;box-shadow:0 2cqw 10cqw #13060b88}
 #card h2{color:#ffdc54;margin:0 0 3cqw;font-size:9.1cqw}
 #details{font-size:4cqw;font-weight:600;line-height:1.52;margin-bottom:5cqw;white-space:pre-line}
@@ -132,7 +142,23 @@ svg{display:block;width:1em;height:1em;fill:currentColor}
  #foot h1:after{content:"";color:#ffcf56;font-size:.74em}
  #foot p{margin-bottom:2.38cqw;font-size:3.55cqw}
 }
-#banner:after{content:"Жми огонь перед оранжевыми стрелками";display:block;font:700 3.58cqw/1.26 Arial,sans-serif;letter-spacing:0;margin-top:1.55cqw;color:#fff4d9}
+#banner:after{content:attr(data-tip);display:block;font:700 3.8cqw/1.26 Arial,sans-serif;letter-spacing:0;margin-top:1.55cqw;color:#fff4d9}
+#gasTip{position:absolute;bottom:calc(var(--safe) + 25cqw);right:3.6%;background:#092839f5;color:#8effea;font-size:4cqw;padding:2.3cqw 3.5cqw;border:1px solid #6affec;border-radius:2.5cqw;pointer-events:none;z-index:3}
+#gasTip:after{content:"";position:absolute;right:5.4cqw;top:100%;border:2cqw solid transparent;border-top-color:#6affec}
+#card.instructions{width:91%;padding:5cqw}
+#card.instructions h2{font-size:7.95cqw}
+#guide{text-align:left;font-size:3.86cqw;font-weight:bold}
+#guide p{line-height:1.32;color:#c5e1ec;margin:0 0 3cqw}
+#guide .tip{font-size:3.48cqw;margin:3.6cqw 0 4cqw;color:#bad7e5}
+#guide b{color:#74fbe9}
+#bindings{display:grid;grid-template-columns:1fr auto;align-items:center;gap:1.3cqw 0}
+#bindings div{text-align:right;font-size:3.6cqw;color:#94b1c0}
+kbd{display:inline-grid;place-items:center;min-width:6.8cqw;padding:.85cqw 1.33cqw;color:#fffbef;background:#294356;border:.32cqw solid #7295ab;border-radius:1.28cqw;box-shadow:0 .42cqw 0 #031522;font:800 3.57cqw/1.12 Arial,sans-serif}
+#autoToggle{margin:3.4cqw 0 0;width:100%;border:1px solid #579196;background:#11343f;padding:2cqw 3cqw;border-radius:2.58cqw;display:flex;justify-content:space-between;font-size:4cqw}
+#autoToggle span{color:#c1d5de;display:flex;align-items:center;gap:1.7cqw;font-size:3.65cqw}
+#autoToggle span:after{content:"";width:10cqw;height:5.6cqw;border-radius:3cqw;background:radial-gradient(circle at 2.8cqw,#f4fbff 1.87cqw,transparent 2.1cqw),#526879}
+#autoToggle[aria-pressed=true] span{color:#7bffed}
+#autoToggle[aria-pressed=true] span:after{background:radial-gradient(circle at 7.2cqw,#0c3636 1.87cqw,transparent 2.1cqw),#70ffdf}
 #gauge{pointer-events:none;position:absolute;bottom:calc(var(--safe) + 26cqw);left:50%;transform:translateX(-50%) skewX(-7deg);display:flex;align-items:center;padding:1.35cqw 3.2cqw 1.3cqw 2.4cqw;border:1px solid #fff1d893;border-radius:3cqw;background:linear-gradient(#392426ed,#1c1014ef);color:#fff3dc;box-shadow:0 .65cqw 1cqw #220a0a60;gap:1.2cqw}
 #gauge b{font-size:5.7cqw;min-width:8.1cqw;text-align:right;font-variant-numeric:tabular-nums}
 #gauge span{font-size:3.05cqw;font-weight:800;white-space:nowrap;letter-spacing:-.02em}
@@ -195,17 +221,39 @@ body{background:radial-gradient(ellipse at 50% 30%,#295164,transparent 71%),repe
 </header>
 <section id="foot">
 <button id="who"></button><h1 class="heavy">ДВЕ ПЕТЛИ</h1><p id="info">42 и 36 м &nbsp; • &nbsp; Трамплин &nbsp; • &nbsp; 2 круга</p>
-<button class="red action heavy" id="start"><svg><use href="#flag"/></svg>НА СТАРТ</button>
+<div id="launchRow">
+ <button class="red action heavy" id="start"><svg><use href="#flag"/></svg>НА СТАРТ</button>
+ <button class="action heavy" id="how" aria-haspopup="dialog"><svg viewBox="0 0 26 24" aria-hidden="true"><path d="M8 5h10q4 0 5 5l1 7q0 5-4 2l-3-3H9l-3 3q-4 3-4-2l1-7q1-5 5-5Z"/><path d="M6 11h5M8.5 8.5v5M16 12h.2M19 10h.2"/></svg>УПРАВЛЕНИЕ</button>
+</div>
 </section>
 <div id="banner" class="heavy" hidden>ДВЕ ПЕТЛИ &nbsp; / &nbsp; ЗАЕЗД 01</div>
 <div id="signal" class="heavy" role="status" hidden></div>
 <div id="toast" class="heavy" role="status" hidden></div>
-<section id="pad" hidden>
-<button id="left" class="red arrow" aria-label="Влево"><svg><use href="#arrow"/></svg></button>
+<div id="gasTip" class="heavy" role="status" hidden>ДЕРЖИ ГАЗ &nbsp; W / ↑</div>
+<section id="pad" aria-label="Управление" hidden>
+<button id="left" class="arrow" aria-label="Влево"><svg><use href="#arrow"/></svg></button>
+<button id="right" class="arrow" aria-label="Вправо"><svg><use href="#arrow"/></svg></button>
 <button id="fire" aria-label="Ускорение"><svg viewBox="0 0 64 72"><path fill="#ffe52e" d="M36 1c7 21-7 20-2 34 8-2 12-10 11-17C76 46 54 68 33 69 11 70 0 51 9 32c3 7 6 9 9 10C14 22 34 19 36 1Z"/><path fill="#fffbc0" d="M30 43c2 6 6 7 9 5l4-7c10 22-9 29-16 24-10-7-2-15 3-22Z"/></svg><span class="heavy"></span></button>
-<button id="right" class="red arrow" aria-label="Вправо"><svg><use href="#arrow"/></svg></button>
+<button id="brake" class="pedal red heavy"><svg viewBox="0 0 40 32" aria-hidden="true"><path fill-rule="evenodd" d="M5 4H35Q40 4 40 9V23Q40 28 35 28H5Q0 28 0 23V9Q0 4 5 4M6 9h4v14H6zm8 0h4v14h-4zm8 0h4v14h-4zm8 0h4v14h-4z"/></svg>ТОРМОЗ</button>
+<button id="gas" class="pedal heavy" aria-label="Газ"><svg viewBox="0 0 40 32" aria-hidden="true"><path d="M3 12 20 1l17 11v7L20 9 3 19zm0 13 17-11 17 11v7L20 22 3 32z"/></svg><span id="gasName">ГАЗ</span></button>
 </section>
-<div id="overlay" hidden><div id="card"><h2 class="heavy" id="headline"></h2><div id="award" hidden><svg aria-hidden="true"><use href="#trophy"/></svg><span id="prize"></span></div><div id="details"></div><button id="proceed" class="red action heavy">ПРОДОЛЖИТЬ</button><button id="retry">Заново</button><button id="chooseAgain">Экипажи</button><button id="home">В меню</button></div></div>
+<div id="overlay" hidden><div id="card" role="dialog" aria-modal="true" aria-labelledby="headline">
+<h2 class="heavy" id="headline"></h2><div id="award" hidden><svg aria-hidden="true"><use href="#trophy"/></svg><span id="prize"></span></div><div id="details"></div>
+<section id="guide" hidden>
+ <p>Левым пальцем рули, правым держи <b>ГАЗ</b>. Для рывка нажми огонь в центре.</p>
+ <div id="bindings">
+  <span>Газ</span><div><kbd>W</kbd> или <kbd>↑</kbd></div>
+  <span>Тормоз</span><div><kbd>S</kbd> или <kbd>↓</kbd></div>
+  <span>Повороты</span><div><kbd>A</kbd> <kbd>D</kbd> или <kbd>←</kbd> <kbd>→</kbd></div>
+  <span>Ускорение</span><div><kbd>Пробел</kbd> или <kbd>Shift</kbd></div>
+  <span>Пауза и подсказки</span><div><kbd>Esc</kbd> или <kbd>P</kbd></div>
+  <span>Заново</span><div><kbd>R</kbd></div>
+ </div>
+ <button id="autoToggle" aria-pressed="false">Автогаз<span id="autoState">ВЫКЛ</span></button>
+ <p class="tip">Тормоз работает и с автогазом. В петле машина сохраняет ход. После прыжка затри 20 м между бирюзовыми линиями, чтобы быстрее зарядить огонь.</p>
+</section>
+<button id="proceed" class="red action heavy">ПРОДОЛЖИТЬ</button><button id="retry">Заново</button><button id="chooseAgain">Экипажи</button><button id="home">В меню</button>
+</div></div>
 <div id="fail" hidden>Для гонки нужен WebGL. Открой файл в браузере с аппаратным ускорением.</div>
 <svg id="circuit" hidden viewBox="0 0 109 54" aria-label="Положение гонщиков и две оранжевые петли">
 <path id="mapBase" fill="#260f17ad" stroke="#1b0c13" stroke-width="9"/>
@@ -375,7 +423,8 @@ function makeField(){
   const slot=player?0:id===0?selected:id,[s,d]=grid[slot];
   let r={id,player,slot,s,d,speed:0,turn:0,side:0,slip:player?.19:0,spin:0,omega:1.65,
    y:0,pitch:0,tilt:0,loops:0,air:false,flights:0,landings:0,compression:0,clearance:0,jumpMeters:0,bestJump:0,
-   camY:0,camSlope:0,camBank:0,camDive:0,fright:10,pounces:0,touching:0,contacts:0,pan:0,lookSpeed:0,
+   camY:0,camSlope:0,camBank:0,camDive:0,camRise:0,camLead:0,camD:d,panRate:0,
+   fright:10,pounces:0,touching:0,contacts:0,pan:0,lookSpeed:0,
    wallSide:0,wallAge:10,wallPower:0,wallHits:0,wallS:0,wallLoss:0,pressed:0,
    bendIndex:0,missed:false,clean:0,wonBends:0,exitBoost:0,
    work:freshPass(),coolTime:recharge,burnTime:burn,
@@ -498,9 +547,10 @@ function spinUp(r,preStart){
  r.omega=mix(prev,target,prev<target?.097:r.landed?.27:.041);
  r.spin+=fixed*.5*(prev+r.omega);
 }
-function driveStep(r,field,input,time){
+function driveStep(r,field,input,time,pedal=1){
  r.boost=max(0,r.boost-fixed);r.heat=max(0,r.heat-fixed);r.hit=max(0,r.hit-fixed);
  r.wallAge=min(10,r.wallAge+fixed);r.exitBoost=max(0,r.exitBoost-fixed);
+ if(r.player&&pedal<0)r.boost=r.exitBoost=0;
  const bend=circuit.curve(r.s),curve=clamp(bend*25,-1,1);
  let side,speed;
  if(!r.player){
@@ -546,8 +596,17 @@ function driveStep(r,field,input,time){
  if(r.player)side+=min(.96,3.8*r.tilt);
  if(r.air){speed=r.flySpeed;side=r.side*.985+.022*r.turn}
  const gain=r.boost>0?.092:r.speed<15?.053:ring ? .043 : .032;
- r.speed=mix(r.speed,speed,r.speed>speed?.054:gain+drive*.048);
- r.side=mix(r.side,side,r.player?.128:.078);r.d+=r.side*fixed;
+ const rolling=r.player&&!r.air&&pedal<=0&&r.boost<=0&&r.exitBoost<=0;
+ if(rolling){
+  // Braking wins over gas. The loop rail carries a slow kart through the
+  // inversion, but never pulls a stopped kart onto the approach.
+  const rail=ring&&u>=ring.entry&&u<ring.exit;
+  const loss=pedal<0?24+.085*r.speed:max(1.7,3.55+.065*r.speed+8*grade);
+  r.speed=max(rail?min(16,r.speed+fixed*14):0,r.speed-loss*fixed);
+ }else r.speed=mix(r.speed,speed,r.speed>speed?.054:gain+drive*.048);
+ r.side=mix(r.side,side,r.player?.128:.078);
+ if(rolling&&r.speed<6)r.side*=ramp(0,6,r.speed);
+ r.d+=r.side*fixed;
  r.slip=mix(r.slip,clamp(.052*r.side+.115*curve,-.435,.435),.134);
  const prev=r.s;
  r.s+=r.speed*fixed/Math.sqrt(1+(r.air?0:grade*grade))*clamp(1+bend*r.d*.49,.88,1.12)*cos(r.slip*.71);
@@ -597,12 +656,12 @@ function scoreBend(r){
  if(!r.missed){r.clean++;r.wonBends|=1<<r.bendIndex;r.exitBoost=1.18}
  r.missed=false;r.bendIndex++;
 }
-function advanceRace(field,input,time){
+function advanceRace(field,input,time,pedal=1){
  const old=field[0].angle;
  for(const r of field){
   r.touching=r.contacts;r.contacts=0;
   r.fright=min(10,r.fright+fixed);
-  driveStep(r,field,input,time);
+  driveStep(r,field,input,time,pedal);
  }
  for(let i=0;i<field.length;i++)for(let j=i+1;j<field.length;j++)contact(field[i],field[j]);
  for(const r of field){
@@ -612,7 +671,7 @@ function advanceRace(field,input,time){
   if(r.loops<laps*2&&r.s>=circuit.rings[r.loops%2].exit+Math.floor(r.loops/2)*circuit.L)r.loops++;
   updateFlightView(r);
   gradePass(r,pourHalf(field[selected]));
-  if(r.player){scoreBend(r);updateChase(r)}
+  if(r.player){scoreBend(r);if(pedal<0)r.exitBoost=0;updateChase(r)}
   const player=field[selected],near=spread(r,player);
   r.lookBack=mix(r.lookBack,r.player?-.28*r.turn:near>0&&near<11?(r.d>player.d?1.56:-1.56):-.17*r.side,.065);
  }
@@ -679,20 +738,20 @@ function altitude(r,prev){
  r.clearance=r.air?max(0,r.y-ground):0;
 }
 function updateFlightView(r){
- // Lead a crest gently. Track the body continuously across the step at the lip.
- const u=loopAt(r.s);
- const ring=circuit.nearby(u,12,12);
- if(ring){
-  r.camSlope=r.camBank=r.camY=r.camDive=0;
-  return;
- }
- const approach=ramp(jump.lip-32,jump.lip-4,u)*(1-ramp(jump.lip+34,jump.lip+70,u));
- const grade=(profile(r.s+10,r.d,true)-profile(r.s-7,r.d,true))/17;
- const lift=approach*3.7;
- r.camSlope=mix(r.camSlope,grade,.086);
- r.camBank=mix(r.camBank,r.tilt,.086);
- r.camY=mix(r.camY,r.y+lift,.155);
- r.camDive=mix(r.camDive,approach*.106+(r.air?clamp(-r.vertical*.009,0,.065):0),.074);
+ if(!r.player)return;
+ // Sample the base deck on both sides of the crest. The loop itself has
+ // its own camera frame and must never be treated as a 42 m hill.
+ const u=loopAt(r.s),onLoop=circuit.nearby(u);
+ const base=m=>circuit.nearby(u+m)?0:profile(u+m,r.d,true);
+ const approach=ramp(jump.lip-42,jump.lip-6,u)*(1-ramp(jump.lip+33,jump.lip+70,u));
+ const distance=28+.42*min(40,r.speed);
+ const rise=max(base(distance),base(distance*.52))-base(0);
+ const grade=(base(12)-base(-8))/20;
+ r.camSlope=mix(r.camSlope,grade,.081);
+ r.camBank=mix(r.camBank,r.tilt,.073);
+ r.camY=mix(r.camY,onLoop?0:r.y,.157);
+ r.camRise=mix(r.camRise,clamp(.30*rise,0,2.42),.082);
+ r.camDive=mix(r.camDive,approach,.077);
 }
 
 // One pour on the return straight, renewed on the next lap. Distances in metres.
@@ -6586,7 +6645,7 @@ const edgeBlocks=[];
   }
  }
 }
-const gate=mesh(()=>{
+const gatePillars=mesh(()=>{
  const p=circuit.at(line);
  group(p.x,0,p.z,-p.a,0,0,()=>{
   for(const i of both){
@@ -6594,6 +6653,11 @@ const gate=mesh(()=>{
    box(i*10.36,2.79,0,.698,5.56,.94,'b41d16');
    for(let y=1;y<5;y++)box(i*10.36,y,0,.71,.272,.951,'ffa713');
   }
+ });
+});
+const gate=mesh(()=>{
+ const p=circuit.at(line);
+ group(p.x,0,p.z,-p.a,0,0,()=>{
   box(0,6.967,0,21.34,1.89,.72,black);
   box(0,7.952,0,21.36,.158,.769,'e42b14');
   box(0,5.99,0,21.36,.132,.757,'e62b17');
@@ -6673,10 +6737,10 @@ function stack(x,z,h){
  for(let i=0;i<3;i++)cyl(x,h-1.1-i*7,z,1.5,.22,iron,14);
  cyl(x,h,z,1.18,.37,'ff6531!',14);
 }
-function bridge(s){
+function bridge(s,top=false){
  const p=surface(s);
  group(p.x,p.y,p.z,-p.a,0,0,()=>{
-  for(let d of both){
+  if(!top)for(let d of both){
    box(d*10.54,6.45,0,1.22,15.7,1.38,navy);
    box(d*10.52,6.54,.7,.64,15.7,.16,gantry);
    box(d*10.54,14.4,0,.97,.45,1.11,ivory);
@@ -6686,6 +6750,7 @@ function bridge(s){
     rod(d*10.56,13.85,0,d*10.56,anchor.y-p.y+.4,end,.093,gantry,6);
    }
   }
+  if(!top)return;
   for(const y of [10.35,11.63])box(0,y,0,21,.39,1.24,gantry);
   for(let i=-10;i<10;i++)rod(i,i%2?11.6:10.4,0,i+1,i%2?10.4:11.6,0,.134,navy,5);
   box(0,11,.7,9.34,2.01,.44,navy);
@@ -6696,6 +6761,7 @@ function bridge(s){
 // Allow for lateral steering while airborne. Keep the entire fixture,
 // including its overhang, outside the takeoff and landing corridor.
 const lampOffset=s=>s>jump.start-3&&s<jump.lip+72?12.75:11.2;
+const gantries=[{s:line,bar:gate},...[circuit.first-29,jump.lip+70].map(s=>({s,bar:mesh(()=>bridge(s,true))}))];
 const warehouse=mesh(()=>{
  works(-23,-19,PI/2,50,14);works(111,-34,-PI/2,85,18);
  works(57,-166,0,95,13);works(30,167,PI,94,15);
@@ -6720,7 +6786,7 @@ const warehouse=mesh(()=>{
    });
   }
  }
- bridge(circuit.first-29);bridge(jump.lip+70);
+ for(const {s} of gantries.slice(1))bridge(s);
  const edge=surface(jump.lip);
  box(edge.x,jump.base+jump.rise/2-.05,edge.z,20.36,jump.rise,.12,navy);
  for(let d of both){
@@ -6860,15 +6926,20 @@ function use(pr,eye,lens){
 // rate must not alter steering response.
 function updateChase(p){
  // A collision changes speed in one tick. Move the look-ahead point gently.
- p.lookSpeed=mix(p.lookSpeed,p.speed,.102);
+ p.lookSpeed=mix(p.lookSpeed,p.speed,.064);
+ p.camD=mix(p.camD,p.d,.116);
+ const lead=wrap(circuit.at(p.s+11+.28*p.lookSpeed).a-p.road);
+ p.camLead=mix(p.camLead,clamp(lead,-.86,.86),.112);
  const away=p.pressed&&p.pressed*p.turn>0;
  const control=away?0:p.turn;
- const response=.184*control+.225*p.slip+.004*p.side;
+ const response=.155*control+.155*p.slip+.003*p.side;
  // On an arc the road already rotates the view. Blend out an inward tap
  // slowly enough that the view does not swing backwards between taps.
  const follows=clamp(31*circuit.curve(p.s),0,1)*ramp(-.46,0,control);
  const target=clamp(response,-.288,.288)*(wide(p)?.87:1)*(1-.32*follows);
- p.pan=mix(p.pan,target,.126-.051*follows);
+ const rate=16-4*follows;
+ p.panRate+=fixed*(rate*rate*(target-p.pan)-1.9*rate*p.panRate);
+ p.pan+=fixed*p.panRate;
 }
 function lensAt(p,clock,ready,ratio){
  const low=reduceMotion.matches;
@@ -6882,56 +6953,63 @@ function lensAt(p,clock,ready,ratio){
  const glance=ready?1:low?0:ramp(1.05,1.93,clock)*(1-ramp(2.48,3.8,clock));
  const rush=low?0:ramp(7,8.35,clock);
  const thrust=low?0:max(ramp(0,.35,p.boost)*ramp(0,.35,p.burnTime-p.boost),.71*ramp(0,.28,p.exitBoost)*ramp(0,.25,1.18-p.exitBoost));
- const ahead=clamp(wrap(circuit.at(p.s+9+.16*p.lookSpeed).a-p.road),-.86,.86);
- const driving=ready?0:ramp(7,7.27,clock);
+ const driving=ready?0:ramp(3.55,5.65,clock);
  const recoil=low?0:p.wallPower*(1-ramp(.02,.38,p.wallAge))*sin(36*p.wallAge);
- const pan=driving*(low?.28:1)*(p.pan+.322*ahead-.022*p.wallSide*recoil);
+ const pan=driving*((low?.22:1)*p.pan+.32*p.camLead-.011*p.wallSide*recoil);
  let a=p.road+(ready?.039:-2.48*(1-u)+.039*glance)+pan;
  const speed=low?0:ramp(18,44,p.lookSpeed);
- const arm=ready?9.12:mix(6.54,8.96,pull)+rush*.97+thrust*.39+min(2.35,p.camDive*18);
- const fov=(ready?3.92:mix(2.72,3.79,pull)-rush*.35-thrust*.225-speed*.28)*min(1,.625/ratio)*(wide(p)?.655:1);
- const ring=circuit.nearby(p.s,30,15);
+ // Leave the introduction and crew inspection close. Pull back before
+ // the green light and use speed, rather than raw button presses, for lag.
+ const arm=ready?9.12:mix(6.54,8.96,pull)+driving*(5.32+speed*1.35+thrust*.36+p.camDive*.78);
+ // On short screens preserve room above the road for the HUD. A gentle
+ // upward bias keeps the far slope in frame as the boom clears the climb.
+ const fov=(ready?3.92:mix(2.72,3.79,pull)-driving*.31-rush*.09-thrust*.13-speed*.19)*min(1,mix(.625,.51,driving)/ratio)*(wide(p)?.655:1);
+ const cameraHeight=mix(2.69,5.33,pull)+driving*(3.28+speed*.66)+.055*recoil+
+   p.camY+p.camRise+p.camDive*3.35-1.6*p.camSlope;
+ const aim=Math.atan((.196+.046*ramp(0,1.84,p.camRise)+.016*p.camDive)/(fov*ratio));
+ const lag=low?0:clamp(.72*(p.camD-p.d),-1.16,1.16);
+ const ring=circuit.nearby(p.s,32,19);
  if(ring){
   // Orbit in the local road frame. A short arc average eases the joins
   // without a yaw reversal at either vertical or a cut at the summit.
-  const s=loopAt(p.s),blend=ramp(ring.entry-30,ring.entry-3,s)*(1-ramp(ring.exit,ring.exit+15,s));
+  const s=loopAt(p.s),blend=ramp(ring.entry-32,ring.entry-3,s)*(1-ramp(ring.exit,ring.exit+19,s));
   const spin=ring.dir*(ring.angle(s-5)+2*ring.angle(s)+ring.angle(s+5))*.25;
   const c=cos(spin),v=sin(spin),turn=pan*(1-.55*blend);
   // Swing to the outside of the ribbon to reveal the inversion. Keep
   // the takeover symmetrical so steering returns to chase on the descent.
-  const phase=ring.angle(s)/TAU;
-  const sweep=low?0:ramp(.012,.35,min(phase,1-phase));
+  const phase=(s-ring.entry)/ring.length;
+  const sweep=low?0:ramp(-.084,.35,min(phase,1-phase));
   a=p.road+p.skew+turn*(1-.82*sweep)+sweep*1.03;
-  const boom=arm+blend*.82+sweep*9.8;
-  const high=mix(5.33+rush*.46+.105*recoil+p.camY-6.55*p.camSlope,6.12,blend)+sweep*5.7;
-  const dy=high-p.y*(1-blend),dz=boom*cos(a);
-  const theta=Math.atan2(dy-1.42,boom)-.074-blend*.064+.022*sweep;
+  const boom=mix(arm,12.58+.42*speed,blend)+sweep*9.2;
+  const dy=mix(cameraHeight-p.y,8.85,blend)+sweep*3.44;
+  const side=lag*(1-blend),dz=boom*cos(a)+side*sin(a);
+  const theta=Math.atan2(dy-1.42,boom)-mix(aim,.15,blend)+.048*sweep;
   const width=fov*(1-.129*blend-.015*sweep);
   // Project world up into camera space. At the crown this is a half
   // turn of the image, so the sky stays above the inverted kart.
   const horizon=Math.atan2(-v*sin(a),c*cos(theta)+v*cos(a)*sin(theta));
   const arcRoll=-spin*ring.dir;
   const roll=low?0:arcRoll+.61*sweep*wrap(horizon-arcRoll);
-  return {a,spin,eye:[p.x-boom*sin(a),p.y+dy*c-dz*v,p.z+dy*v+dz*c],
+  return {a,spin,eye:[p.x-boom*sin(a)+side*cos(a),p.y+dy*c-dz*v,p.z+dy*v+dz*c],
    lens:[cos(theta),sin(theta),width,width*ratio],glance,roll};
  }
  // Near the stands, keep the boom inside the clear space over the road.
  if(driving>0){
   const rear=circuit.at(p.s-arm),dx=p.x-arm*sin(a)-rear.x,dz=p.z+arm*cos(a)-rear.z;
-  const offset=dx*cos(rear.a)+dz*sin(rear.a);
-  a+=(offset-clamp(offset,-9.6,9.6))/arm;
+  const offset=dx*cos(rear.a)+dz*sin(rear.a)+lag*cos(rear.a-a);
+  a+=(offset-clamp(offset,-8.25,8.25))/arm;
  }
  const impact=.135*sin(p.compression*24)*p.compression;
- const height=ready?5.39:mix(2.69,5.33,pull)+rush*.46+.105*recoil+p.camY-6.55*p.camSlope+(low?0:impact);
+ const height=ready?5.39:cameraHeight+(low?0:impact);
  let theta=ready?.323+.054*ramp(.475,.603,ratio):mix(.131,.323,pull)+rush*.018-.756*p.camSlope+p.camDive-.006*thrust;
- const shift=glance*.15;
+ const shift=glance*.15+lag;
  const eye=[p.x-arm*sin(a)+shift*cos(a),height,p.z+arm*cos(a)+shift*sin(a)];
  const rear=circuit.at(p.s-arm);
  const offset=(eye[0]-rear.x)*cos(rear.a)+(eye[2]-rear.z)*sin(rear.a);
  eye[1]=max(eye[1],profile(p.s-arm,offset)+2.05);
  // Keep the focus on the seated driver even as we clear the lip. The
  // subsequent descent is seen over the driver's head rather than through it.
- theta=mix(theta,Math.atan2(eye[1]-p.y-1.42,arm)-.074+.15*p.camDive,driving);
+ theta=mix(theta,Math.atan2(eye[1]-mix(p.y,p.camY,.58)-1.42,arm)-aim,driving);
  return {a,eye,lens:[cos(theta),sin(theta),fov,fov*ratio],glance};
 }
 function seat(m,k){
@@ -7161,7 +7239,17 @@ function render(){
   gl.uniform1i(solid.lightHeight,pass===2?0:3);
   gl.uniform1f(solid.team,0);
   if(pass!==2){
-   draw(warehouse,identity);draw(gate,identity);supporters(visible,now,pass);
+   draw(warehouse,identity);draw(gatePillars,identity);
+   // When the chase camera passes above a crossbar it would otherwise
+   // sweep across the driver. Fade only the span, leaving the posts.
+   for(const {s,bar} of gantries){
+    const gap=spread(p,{s});
+    const fade=ramp(-3,2,gap)*(1-ramp(18,24,gap));
+    if(fade>=1)continue;
+    gl.uniform1f(solid.fade,fade);draw(bar,identity);
+   }
+   gl.uniform1f(solid.fade,0);
+   supporters(visible,now,pass);
    for(const {obj,x,z,m} of fixtures)if(visible(x,z,7))draw(obj,m);
   }
   for(const {mid,walls} of edgeBlocks){
@@ -7265,6 +7353,9 @@ const ui=Object.fromEntries(Array.from(document.querySelectorAll('[id]'),q=>[q.i
 const keys=new Set(),touch=new Map(),fireLabel=ui.fire.querySelector('span');
 let mode='ready',field=makeField(),preview=0,t=0,ticks=0,frames=0,remain=0,prevTime=0;
 let message='',until=0,mute=false,record=0;
+const autoKey='hodman.kart4.loops.auto';
+let helpOpen=false,autoGas=false;
+try{autoGas=localStorage.getItem(autoKey)==='1'}catch{}
 const personalRecord=()=>'hodman.kart4.loops.time.'+selected;let recordKey=personalRecord();
 try{record=Number(localStorage.getItem(recordKey))||0}catch{}
 function openSound(){
@@ -7314,27 +7405,38 @@ function held(dir){
  for(const button of touch.values())if(button===dir)return true;
  return false;
 }
-function clearInput(){keys.clear();touch.clear();ui.left.classList.remove('down');ui.right.classList.remove('down')}
-function ignite(){
- if(mode==='running'&&ticks>=420&&tapFire(field[selected]))note(139,.49,.108,0,4.8);
+const pads=new Map([[ui.left,-1],[ui.right,1],[ui.fire,0],[ui.gas,2],[ui.brake,-2]]);
+const keyDir={ArrowLeft:-1,KeyA:-1,ArrowRight:1,KeyD:1,ArrowUp:2,KeyW:2,ArrowDown:-2,KeyS:-2};
+const pedal=()=>held(-2)?-1:autoGas||held(2)?1:0;
+function clearInput(){
+ keys.clear();touch.clear();
+ for(const button of pads.keys())button.classList.remove('down');
 }
-for(const btn of [ui.left,ui.right,ui.fire]){
- const dir=btn===ui.left?-1:btn===ui.right?1:0;
+function ignite(){
+ if(mode==='running'&&ticks>=420&&!held(-2)&&tapFire(field[selected]))note(139,.49,.108,0,4.8);
+}
+for(const [btn,dir] of pads){
  btn.onpointerdown=e=>{
   if(mode!=='running'||e.button!==0)return;
   e.preventDefault();btn.setPointerCapture(e.pointerId);touch.set(e.pointerId,dir);
   if(!dir)ignite();
  };
+ btn.onpointermove=e=>{
+  if(!dir||!touch.has(e.pointerId))return;
+  const over=document.elementFromPoint(e.clientX,e.clientY)?.closest('button');
+  const next=pads.get(over);
+  if(Math.abs(next)===Math.abs(dir))touch.set(e.pointerId,next);
+ };
  for(const ev of ['pointerup','pointercancel','lostpointercapture'])btn.addEventListener(ev,e=>touch.delete(e.pointerId));
  btn.addEventListener('contextmenu',e=>e.preventDefault());
 }
-const keyDir={ArrowLeft:-1,KeyA:-1,ArrowRight:1,KeyD:1};
 window.addEventListener('keydown',e=>{
  if(e.ctrlKey||e.altKey||e.metaKey)return;
  const c=e.code;
  if(![...Object.keys(keyDir),'Space','Escape','KeyP','Enter','KeyR','ShiftLeft','ShiftRight'].includes(c))return;
  if((c==='Enter'||c==='Space')&&document.activeElement?.matches('button:focus-visible')&&mode!=='running')return;
  e.preventDefault();if(e.repeat)return;
+ if(helpOpen){if(c==='Escape'||c==='Enter'||c==='Space')closeHelp();return}
  if(c==='Escape'||c==='KeyP'){if(mode==='paused')resume();else pause();return}
  if(c==='KeyR'||((c==='Enter'||c==='Space')&&(mode==='ready'||mode==='end'))){begin();return}
  if(mode==='paused'&&c==='Enter'){resume();return}
@@ -7346,13 +7448,37 @@ window.addEventListener('keyup',e=>keys.delete(e.code));
 function layout(){
  const ready=mode==='ready',run=mode==='running';
  ui.foot.hidden=ui.brand.hidden=ui.browse.hidden=!ready||viewing>=0;
- ui.overlay.hidden=ready||run;ui.pause.hidden=!run;
- ui.retry.hidden=mode==='end';ui.hud.hidden=ready||t<3.1;
+ ui.overlay.hidden=(ready&&!helpOpen)||run;ui.pause.hidden=!run;
+ ui.bar.inert=ui.foot.inert=!ui.overlay.hidden;
+ ui.guide.hidden=!helpOpen&&mode!=='paused';
+ ui.card.classList.toggle('instructions',!ui.guide.hidden);
+ ui.details.hidden=mode!=='end';ui.chooseAgain.hidden=ui.home.hidden=helpOpen;
+ ui.retry.hidden=mode!=='paused';ui.hud.hidden=ready||t<3.1;
  ui.pad.hidden=!run||t<3.25;
  ui.banner.hidden=!run||t<.42||t>2.87;
 }
+function showPedalMode(){
+ ui.autoToggle.setAttribute('aria-pressed',String(autoGas));
+ setLabel(ui.autoState,autoGas?'ВКЛ':'ВЫКЛ');
+ setLabel(ui.gasName,autoGas?'АВТО':'ГАЗ');
+ ui.banner.dataset.tip=autoGas?'Автогаз включён · Тормоз — S или ↓':'Держи ГАЗ справа или нажми W / ↑';
+}
+showPedalMode();
+ui.autoToggle.onclick=()=>{
+ autoGas=!autoGas;
+ try{localStorage.setItem(autoKey,autoGas?'1':'0')}catch{}
+ showPedalMode();
+};
+ui.how.onclick=()=>{
+ helpOpen=true;
+ ui.headline.textContent='УПРАВЛЕНИЕ';ui.proceed.textContent='ПОНЯТНО';
+ ui.award.hidden=true;layout();ui.proceed.focus({preventScroll:true});
+};
+function closeHelp(){
+ helpOpen=false;layout();ui.how.focus({preventScroll:true});
+}
 function begin(){
- resetPixels();
+ helpOpen=false;resetPixels();
  const carry=mode==='ready'&&viewing<0&&!reduceMotion.matches;
  viewing=-1;ui.gridView.hidden=true;ui.sound.hidden=false;ui.award.hidden=true;
  openSound();clearInput();field=makeField();
@@ -7367,7 +7493,6 @@ function pause(){
  if(mode!=='running')return;
  clearInput();mode='paused';
  ui.headline.textContent='ПАУЗА';ui.proceed.textContent='ПРОДОЛЖИТЬ';
- ui.details.textContent=pilotHelp;
  layout();hud();motor();
 }
 function resume(){
@@ -7471,7 +7596,6 @@ window.addEventListener('keydown',e=>{
   else ui.raceNow.click();
  }
 },true);
-const pilotHelp='Оранжевые стрелки ускоряют машину перед петлёй. На вершине можно рулить и обгонять. Чистый поворот даёт рывок.\n\nПосле прыжка затри 20 м бетона между бирюзовыми линиями, чтобы зарядить огонь быстрее.\n\n← и → рулят, огонь или пробел дают ускорение. Esc ставит игру на паузу.';
 function cupResult(p,rank){
  ui.details.textContent+='\nМёртвые петли   '+p.loops+' из '+(laps*2)+'\nЧистые повороты   '+p.clean+' из 4\nЗатирка бетона   '+p.work.count+' из '+laps+'\nДальний прыжок   '+p.bestJump.toFixed(1).replace('.',',')+' м';
  ui.award.hidden=rank!==1;
@@ -7588,7 +7712,7 @@ function pilotHud(p){
 
 ui.start.onclick=ui.retry.onclick=begin;
 ui.pause.onclick=pause;
-ui.proceed.onclick=()=>mode==='paused'?resume():begin();
+ui.proceed.onclick=()=>helpOpen?closeHelp():mode==='paused'?resume():begin();
 ui.home.onclick=()=>{
  resetPixels();
  mode='ready';t=ticks=preview=remain=until=0;clearInput();field=makeField();
@@ -7614,6 +7738,10 @@ function hud(){
  ui.fill.style.width=ui.dot.style.left=percent;
  ui.toast.hidden=!(driving&&t<until);setLabel(ui.toast,message);
  ui.left.classList.toggle('down',held(-1));ui.right.classList.toggle('down',held(1));
+ const drive=pedal();
+ ui.gas.classList.toggle('down',drive>0);ui.brake.classList.toggle('down',drive<0);
+ ui.gasTip.hidden=!driving||tick<3.45||drive!==0||p.speed>1||p.boost>0;
+ if(!ui.gasTip.hidden)ui.gauge.hidden=true;
  ui.fire.classList.toggle('cool',p.boost<=0&&p.heat>0);
  ui.fire.style.setProperty('--arc',100*(p.boost>0?p.boost/p.burnTime:1-p.heat/p.coolTime)+'%');
  setLabel(fireLabel,p.boost<=0&&p.heat>0?Math.ceil(p.heat):'');
@@ -7629,7 +7757,7 @@ function tickRace(){
   return;
  }
  const lap=p.lapTime,hit=p.hit,clean=p.clean;
- advanceRace(field,Number(held(1))-Number(held(-1)),t-fixed-7);
+ advanceRace(field,Number(held(1))-Number(held(-1)),t-fixed-7,pedal());
  if(field[0].fright===0&&Math.abs(field[0].s-p.s)<16){note(545,.14,.078,.115,1.58);note(860,.225,.064,.24,.55)}
  if(!hit&&p.hit)note(141,.18,.196,0,.32);
  raceCues(p,clean);if(!lap&&p.lapTime){announce('ПОСЛЕДНИЙ КРУГ',1.64);note(733,.16,.13);note(978,.23,.13,.134)}
