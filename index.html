@@ -6970,28 +6970,23 @@ function lensAt(p,clock,ready,ratio){
  const lag=low?0:clamp(.72*(p.camD-p.d),-1.16,1.16);
  const ring=circuit.nearby(p.s,32,19);
  if(ring){
-  // Orbit in the local road frame. A short arc average eases the joins
-  // without a yaw reversal at either vertical or a cut at the summit.
+  // Follow the kart's rotating frame. The camera and its up vector go
+  // through both verticals with the driver, without a world-up correction.
   const s=loopAt(p.s),blend=ramp(ring.entry-32,ring.entry-3,s)*(1-ramp(ring.exit,ring.exit+19,s));
-  const spin=ring.dir*(ring.angle(s-5)+2*ring.angle(s)+ring.angle(s+5))*.25;
-  const c=cos(spin),v=sin(spin),turn=pan*(1-.55*blend);
-  // Swing to the outside of the ribbon to reveal the inversion. Keep
-  // the takeover symmetrical so steering returns to chase on the descent.
-  const phase=(s-ring.entry)/ring.length;
-  const sweep=low?0:ramp(-.084,.35,min(phase,1-phase));
-  a=p.road+p.skew+turn*(1-.82*sweep)+sweep*1.03;
-  const boom=mix(arm,12.58+.42*speed,blend)+sweep*9.2;
-  const dy=mix(cameraHeight-p.y,8.85,blend)+sweep*3.44;
+  // Widen the view gradually so there is space for the skyline on both
+  // sides of the track. Match the pull-in to keep the driver in place.
+  const curve=ramp(ring.entry-32,ring.entry+12,s)*(1-ramp(ring.exit-15,ring.exit+19,s));
+  const spin=ring.dir*(ring.angle(s-3)+2*ring.angle(s)+ring.angle(s+3))*.25;
+  const c=cos(spin),v=sin(spin);
+  a=p.road+p.skew+pan*(1-.57*blend);
+  // Keep the eye inside the smaller loop even on the way down.
+  const boom=mix(arm,9.05+.28*speed,curve);
+  const dy=mix(cameraHeight-p.y,6.85,curve);
   const side=lag*(1-blend),dz=boom*cos(a)+side*sin(a);
-  const theta=Math.atan2(dy-1.42,boom)-mix(aim,.15,blend)+.048*sweep;
-  const width=fov*(1-.129*blend-.015*sweep);
-  // Project world up into camera space. At the crown this is a half
-  // turn of the image, so the sky stays above the inverted kart.
-  const horizon=Math.atan2(-v*sin(a),c*cos(theta)+v*cos(a)*sin(theta));
-  const arcRoll=-spin*ring.dir;
-  const roll=low?0:arcRoll+.61*sweep*wrap(horizon-arcRoll);
+  const width=fov*mix(1,wide(p)?.64:.49,curve);
+  const theta=Math.atan2(dy-1.42,boom)-mix(aim,Math.atan(.222/(width*ratio)),blend);
   return {a,spin,eye:[p.x-boom*sin(a)+side*cos(a),p.y+dy*c-dz*v,p.z+dy*v+dz*c],
-   lens:[cos(theta),sin(theta),width,width*ratio],glance,roll};
+   lens:[cos(theta),sin(theta),width,width*ratio],glance,roll:0};
  }
  // Near the stands, keep the boom inside the clear space over the road.
  if(driving>0){
